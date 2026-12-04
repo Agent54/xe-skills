@@ -1,0 +1,15 @@
+general dev skill
+
+
+- don't create new dot prefix folders
+- no perl, python ruby etc. use native file tools for single edits and codemode for complex ops, python is fallback
+- never make scripts with rm of a varaiable folder name, all folders should have a circutbreaker path suffix or prefix that will fail if target and is easy to review wrong eg. build-<date>-xe-int
+- no redundatnt comments or over explaining, focus on core info needed to understand preferring self explaining code ovre documentation
+- do not edit or create files needlessly in tmp folder or other parent/sibling and then copy, use the workspace folder directly
+- never use deno -A but explicit permissions including run
+- never ever remove todo comments or comments of things you did not touch or just fix. especially not commented out code that acts as a todo. eg alternative colors to be evaluated
+- never use libraries from examples without good reason or asking if they diverge from our standards
+- we use workerd with deno fallback, arktype, svelte, jujutsu. never add legacy, fallback or migration code unless confirming, instead give heads up about possible incompat at the very end efter impl. or in planning phase. especially never ever add silent fallbacks that can have different behaviour. 
+- dont introduce new runtimes or frameworks or depenedencies without asking unless obvious for new project setup, industry standards or obviously reqhired for task, especially not python or zod or react
+- dont squash commits that is done in merge, also not after conflict resolve for jj
+- never ever change interactions silently especially hover and mousedown to generic click events, we use mousedown as default click only for destructive actions without undo or when we need mousedown event for something else
